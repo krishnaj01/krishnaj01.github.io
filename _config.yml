@@ -28,8 +28,8 @@ url: "https://krishnaj01.github.io"
 github:
   username: krishnaj01 # change to your GitHub username
 
-# twitter:
-  # username: twitter_username # change to your Twitter username
+twitter:
+  username: krishna_jh01 # X username, used for link-preview cards on X
 
 linkedin:
   username: krishna-jhanwar # change to your LinkedIn username
@@ -46,6 +46,8 @@ social:
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
     - https://www.linkedin.com/in/krishna-jhanwar
+    - https://x.com/krishna_jh01
+    - https://www.krishnajhanwar.tech/
 
 # Site Verification Settings
 webmaster_verifications:
