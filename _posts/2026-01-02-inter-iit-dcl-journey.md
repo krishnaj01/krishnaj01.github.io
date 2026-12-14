@@ -34,11 +34,11 @@ The Inter IIT Tech Meet is the flagship technical competition between the IITs. 
 Companies and organizations set real-world problems with clear deliverables. Each IIT puts a team on each PS, and points from every PS add up to the overall standings. That makes it very competitive and very close to real industry work.
 
 ![The Inter IIT Tech Meet 14.0 stage at IIT Patna](tech-meet-venue.jpg){: w="700" }
-_"Resonating Cascades": the main stage at IIT Patna._
+_Inter IIT Tech Meet 14.0 at IIT Patna: "Resonating Cascades"._
 
 ## Getting Selected
 
-Being a DCL is mostly not a technical role. The job is to make sure that around **80 people** across all the PS teams have what they need, know their deadlines and submit on time. You also handle travel, money and paperwork in the background.
+Being a DCL is mostly not a technical role. The job is to make sure that roughly **80 people** across all the PS teams have what they need, know their deadlines and submit on time. You also handle travel, money and paperwork in the background.
 
 The interviews were mostly about that: how I would handle the people, the planning and the pressure. When the result came in at the start of September, I was excited and a bit nervous about how much work lay ahead.
 
@@ -98,28 +98,28 @@ The four days were a blur of:
 
 All the effort was worth it.
 
-In **Inter IIT Tech Meet 13.0**, IIT Bhilai finished **22nd**. This year, as **Team 42**, we finished **15th out of 23 IITs** with **1202.17 points**. That's a **7-place jump**, and **IIT Bhilai's best Tech Meet result so far**.
+In **Inter IIT Tech Meet 13.0**, IIT Bhilai finished **22nd**. This year, as **Team 42**, we finished **15th out of 23 IITs**. That's a **7-place jump**, and **IIT Bhilai's best Tech Meet result so far**.
 
 ![Final leaderboard spreadsheet with IIT Bhilai highlighted at 15th place](final-leaderboard.jpeg){: w="800" }
-_The final leaderboard. IIT Bhilai at #15 with 1202.17 points._
+_The final leaderboard, with IIT Bhilai at #15._
 
-Here is our finish in each problem statement, taken from the official final results sheet:
+We competed in every problem statement. Here are some of our finishes:
 
-| Problem Statement | Points | Rank (of 23) |
-|---|---:|:---:|
-| **Arista Networks** | 320.02 | **6** |
-| **Eternal** | 135.91 | **7** (tied) |
-| **Qtrino Labs** | 121.66 | **7** |
-| **ISRO Geospatial** | 136.83 | **9** |
-| **ISRO VLSI** | 90.69 | **10** (tied) |
-| Adobe | 40.00 | 11 (tied) |
-| Ebullient Securities | 60.00 | 13 (tied) |
-| STEMvibe | 15.00 | 13 (tied) |
-| Pathway | 91.99 | 14 |
-| EC | 58.50 | 15 |
-| Game Connect (Game Dev) | 25.00 | 15 (tied) |
-| Observe.AI | 43.37 | 17 |
-| SAC | 63.20 | 17 |
+| Problem Statement | Rank (of 23) |
+|---|:---:|
+| **Arista Networks** | **6** |
+| **Eternal** | **7** (tied) |
+| **Qtrino Labs** | **7** |
+| **ISRO Geospatial** | **9** |
+| **ISRO VLSI** | **10** (tied) |
+| Adobe | 11 (tied) |
+| Ebullient Securities | 13 (tied) |
+| STEMvibe | 13 (tied) |
+| Pathway | 14 |
+| EC | 15 |
+| Game Connect (Game Dev) | 15 (tied) |
+| Observe.AI | 17 |
+| SAC | 17 |
 
 A few things stand out to me:
 
